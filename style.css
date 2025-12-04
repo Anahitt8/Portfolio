@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+section {
+    width: 100%;
+    height: auto;
+    padding: 30px 10% 80px;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    min-width: 320px;
+    gap: 20px;
+
+}
+
+header {
+    height: max-content;
+    min-width: 255px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 2px 3px rgba(128, 128, 128, 0.612);
+    flex-grow: 1;
+
+
+}
+
+.avatar {
+    width: 100%;
+    height: 296.58px;
+    background: url(./web.jpg);
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+
+}
+
+.avatar>h2 {
+
+    padding: 30px 20px;
+    color: white;
+
+}
+
+.info {
+    width: 100%;
+    height: calc(100% - 296.58px);
+    padding: 0 8px;
+
+}
+
+.info_content {
+    width: 100%;
+    border-bottom: .5px solid rgba(128, 128, 128, 0.557);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+
+}
+
+.info_content>p {
+    width: 100%;
+    gap: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.info_content>p>svg {
+    width: 20px;
+    height: 20px;
+}
+
+.info_content>p>a {
+    text-decoration: none;
+    color: black;
+}
+
+.skills {
+    width: 100%;
+    padding: 20px 0;
+    border-bottom: .5px solid rgba(128, 128, 128, 0.557);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.language {
+    margin-bottom: 30px;
+}
+
+.skills>h2,
+.language>h2 {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+
+.progress {
+    height: 19px;
+    width: 100%;
+    border-radius: 50px;
+    background: rgba(128, 128, 128, 0.315);
+}
+
+.prog1 {
+    color: white;
+    width: 90%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+.prog2 {
+    color: white;
+    width: 65%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+.prog3 {
+    color: white;
+    width: 30%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+.prog4 {
+    color: white;
+    width: 50%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+
+.prog5 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+.prog6 {
+    width: 75%;
+    height: 100%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+.prog7 {
+    width: 70%;
+    height: 100%;
+    border-radius: 50px;
+    background: #009688;
+    text-align: center;
+
+}
+
+
+main {
+
+    flex-grow: 1;
+    width: 399.98px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+
+
+
+}
+
+.main_content {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 2px 3px rgba(128, 128, 128, 0.612);
+    margin-bottom: 20px;
+    padding: 0 8px;
+
+}
+
+.work_content {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 29px 15px;
+    border-bottom: groove .5px rgba(128, 128, 128, 0.409);
+}
+
+.work_content>h2,
+.work_content>h3,
+.work_content>h4,
+.work_content>p {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+}
+
+.work_content>h2 {
+    padding-bottom: 20px;
+}
+
+.front>h4>span {
+    background: #009688;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-weight: 100;
+}
+
+.work_content>h4 {
+    color: #009688;
+    font-weight: 300;
+}
+
+svg {
+    width: 20px;
+    height: 20px;
+}
+
+footer {
+    width: 100%;
+    height: 127.78px;
+    background: #009688;
+    min-width: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-direction: column;
+    color: white;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+
+
+}
+
+.icons>a {
+    width: 25px;
+    height: 25px;
+    filter: brightness(146);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+
+
+}
